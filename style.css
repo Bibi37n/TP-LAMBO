@@ -1,0 +1,20 @@
+.navigation{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: black;
+}
+
+.alignement{
+    display: flex;     
+    gap: 20px; 
+    padding: 0; 
+}
+
+.contenant{
+    background-image: url("images/background1.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    
+}
