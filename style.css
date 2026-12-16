@@ -181,11 +181,29 @@ body {
 
 
 .noir{
-    background-color: rgb(145, 145, 145);
+    background-color: #181818;
+    padding-top: 50px;
 }
 
+
 .test{
+    display: flex;
+    flex-direction: column;
+    min-width: 75%;         /* Définit la longueur de la barre (sans width) */
+    max-width: 75%;
     
+}
+
+
+.test1{
+    border-top: 5px solid #585858;
+    display: flex;
+    justify-content: center;
+    flex: 0 1 75%
+}
+
+p{
+    color:white;
 }
 
 
